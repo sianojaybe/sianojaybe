@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="224" viewBox="0 0 1200 224" role="img" aria-labelledby="title desc">
+  <title id="title">What I Build</title>
+  <desc id="desc">A full-width table showing systems, scope, and domains.</desc>
+  <defs>
+    <style>
+      .label { font: 600 19px -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif; fill: #e6edf3; }
+      .cell { font: 400 18px -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif; fill: #e6edf3; }
+      .strong { font-weight: 600; }
+      .line { stroke: #3d444d; stroke-width: 1.25; fill: none; }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="1198" height="222" rx="9" fill="#0d1117" stroke="#3d444d" stroke-width="1.5"/>
+  <path d="M10 1 H1190 Q1199 1 1199 10 V54 H1 V10 Q1 1 10 1Z" fill="#161b22"/>
+  <rect x="1" y="55" width="1198" height="55" fill="#0d1117"/>
+  <rect x="1" y="111" width="1198" height="55" fill="#161b22"/>
+  <rect x="1" y="167" width="1198" height="56" fill="#0d1117"/>
+  <path class="line" d="M1 54.5 H1199 M1 110.5 H1199 M1 166.5 H1199 M285 1 V223 M740 1 V223"/>
+  <text class="label" x="28" y="35">System</text>
+  <text class="label" x="310" y="35">Scope</text>
+  <text class="label" x="765" y="35">Domain</text>
+  <text class="cell strong" x="28" y="89">POS &amp; Inventory</text>
+  <text class="cell" x="310" y="89">Sales, stock levels, and credit tracking</text>
+  <text class="cell" x="765" y="89">Retail stores &amp; groceries</text>
+  <text class="cell strong" x="28" y="145">Booking Systems</text>
+  <text class="cell" x="310" y="145">Appointment and service scheduling</text>
+  <text class="cell" x="765" y="145">Clinics, salons &amp; service businesses</text>
+  <text class="cell strong" x="28" y="201">Record Management</text>
+  <text class="cell" x="310" y="201">Digital document storage and organization</text>
+  <text class="cell" x="765" y="201">Schools &amp; cooperatives</text>
+</svg>
