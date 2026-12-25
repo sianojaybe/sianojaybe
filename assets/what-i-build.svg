@@ -19,8 +19,8 @@
   <text class="label" x="310" y="35">Scope</text>
   <text class="label" x="765" y="35">Domain</text>
   <text class="cell strong" x="28" y="89">POS &amp; Inventory</text>
-  <text class="cell" x="310" y="89">Sales, stock levels, and credit tracking</text>
-  <text class="cell" x="765" y="89">Retail stores &amp; groceries</text>
+  <text class="cell" x="310" y="89">Sales, tingi stock, utang ledger, and offline sync</text>
+  <text class="cell" x="765" y="89">Sari-sari stores, groceries &amp; minimarts</text>
   <text class="cell strong" x="28" y="145">Booking Systems</text>
   <text class="cell" x="310" y="145">Appointment and service scheduling</text>
   <text class="cell" x="765" y="145">Clinics, salons &amp; service businesses</text>

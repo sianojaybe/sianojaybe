@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="224" viewBox="0 0 1200 224" role="img" aria-labelledby="title desc">
-  <title id="title">Tindora POS modules</title>
-  <desc id="desc">A full-width table listing the POS, Inventory, and Credit Tracking modules and their functions.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="392" viewBox="0 0 1200 392" role="img" aria-labelledby="title desc">
+  <title id="title">Tindora-POS modules</title>
+  <desc id="desc">A full-width table listing the Tindora-POS modules and their functions.</desc>
   <defs>
     <style>
       .label { font: 600 19px -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif; fill: #e6edf3; }
@@ -9,18 +9,27 @@
       .line { stroke: #3d444d; stroke-width: 1.25; fill: none; }
     </style>
   </defs>
-  <rect x="1" y="1" width="1198" height="222" rx="9" fill="#0d1117" stroke="#3d444d" stroke-width="1.5"/>
+  <rect x="1" y="1" width="1198" height="390" rx="9" fill="#0d1117" stroke="#3d444d" stroke-width="1.5"/>
   <path d="M10 1 H1190 Q1199 1 1199 10 V54 H1 V10 Q1 1 10 1Z" fill="#161b22"/>
-  <rect x="1" y="55" width="1198" height="55" fill="#0d1117"/>
-  <rect x="1" y="111" width="1198" height="55" fill="#161b22"/>
+  <rect x="1" y="55" width="1198" height="56" fill="#0d1117"/>
+  <rect x="1" y="111" width="1198" height="56" fill="#161b22"/>
   <rect x="1" y="167" width="1198" height="56" fill="#0d1117"/>
-  <path class="line" d="M1 54.5 H1199 M1 110.5 H1199 M1 166.5 H1199 M255 1 V223"/>
+  <rect x="1" y="223" width="1198" height="56" fill="#161b22"/>
+  <rect x="1" y="279" width="1198" height="56" fill="#0d1117"/>
+  <rect x="1" y="335" width="1198" height="56" fill="#161b22"/>
+  <path class="line" d="M1 54.5 H1199 M1 110.5 H1199 M1 166.5 H1199 M1 222.5 H1199 M1 278.5 H1199 M1 334.5 H1199 M255 1 V391"/>
   <text class="label" x="28" y="35">Module</text>
   <text class="label" x="280" y="35">Function</text>
   <text class="cell strong" x="28" y="89">POS</text>
-  <text class="cell" x="280" y="89">Processes sales through a structured checkout flow</text>
+  <text class="cell" x="280" y="89">Mobile-first checkout with cash, GCash, Maya, utang, split payments, and 58mm/80mm receipts</text>
   <text class="cell strong" x="28" y="145">Inventory</text>
-  <text class="cell" x="280" y="145">Tracks products, stock quantities, and movement</text>
-  <text class="cell strong" x="28" y="201">Credit Tracking</text>
-  <text class="cell" x="280" y="201">Maintains customer credit balances and records</text>
+  <text class="cell" x="280" y="145">Products, pack-to-piece conversion, stock-in lots, expiry, low-stock alerts, and FEFO deduction</text>
+  <text class="cell strong" x="28" y="201">Utang Ledger</text>
+  <text class="cell" x="280" y="201">Customer credit limits, charges, partial payments, balances, statements, and SMS reminders</text>
+  <text class="cell strong" x="28" y="257">BIR-format Outputs</text>
+  <text class="cell" x="280" y="257">Sales Invoice, X-reading, Z-reading, e-journal text, and structured invoice JSON</text>
+  <text class="cell strong" x="28" y="313">Offline Mode</text>
+  <text class="cell" x="280" y="313">Service worker app shell, IndexedDB catalog cache, queued sales, and duplicate-safe sync</text>
+  <text class="cell strong" x="28" y="369">Reports &amp; Shifts</text>
+  <text class="cell" x="280" y="369">Daily sales, profit, utang aging, stock movements, cashier shifts, and cash variance</text>
 </svg>
